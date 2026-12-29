@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+pnpm-lock.yaml
+.agents/
+docs/
+agents.md
+agents.md.md
+pnpm-workspace.yaml
+prisma/migrations/
